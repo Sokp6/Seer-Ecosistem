@@ -1,0 +1,13 @@
+# Секреты
+.env
+
+# Память Claude (memory tool)
+memories/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
